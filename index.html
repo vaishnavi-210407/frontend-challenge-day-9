@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wheather App</title>
+
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <link rel="stylesheet" href="./assets/css/bootstrap.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+     <div class="background">
+        <div class="weather-card">
+            <h1>☁ SkyCast</h1>
+            <p class="subtitle">Real-time Weather Forecast</p>
+
+            <div class="search-box">
+                <input type="text" id="city" placeholder="Search city...">
+                <button onclick="getWeather()">🔍</button>
+            </div>
+
+            <div class="weather" id="weatherBox">
+                <p class="default-text">Enter a city to check weather</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="./assets/js/script.js"></script>
+    <script src="./assets/js/bootstrap.min.js"></script>
+</body>
+</html>
